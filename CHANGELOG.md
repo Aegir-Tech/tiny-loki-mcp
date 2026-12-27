@@ -7,6 +7,8 @@ This project uses semantic versioning. Release tags use the
 
 ## Unreleased
 
+- Updated to TypeScript 7, zod 4, the current MCP SDK, Node.js 26 type
+  definitions, and v7 of the checkout and setup-node actions.
 - Added Dependabot configuration for weekly dependency and GitHub Actions
   update PRs.
 - Documented dependency update posture.
